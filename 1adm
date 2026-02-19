@@ -1,0 +1,19 @@
+<html>
+    <style>
+        body{
+        background-color:lightblue;
+        background-image:url("https://png.pngtree.com/background/20230416/original/pngtree-website-contrast-color-illustration-background-picture-image_2443563.jpg")
+        background-size:100%
+        background-repart:no-repart;{
+            
+        
+        }
+        div{
+            background-color:white;
+            width:80%;
+            height:80px;
+            color:white;
+            margin-left:10%
+        }
+    </style>
+    <body>
